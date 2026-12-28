@@ -2,7 +2,7 @@
 
 Last changed: 28 December 2026
 
-Project Harmony is a music player made by Law of Harmony. This page says what the app does with your information. In short: your music, your listening and your settings stay on your phone. There are no ads, no tracking and no account with us. We run no server and receive nothing from the app.
+Project Harmony is a music player made by Harmony License. This page says what the app does with your information. In short: your music, your listening and your settings stay on your phone. There are no ads, no tracking and no account with us. We run no server and receive nothing from the app.
 
 ## What stays on your phone
 
@@ -31,6 +31,7 @@ Each part below works only after you switch it on, sign in, or press its button.
 - **MusicBrainz and Cover Art Archive:** song, artist and album names, to find tags, credits and covers.
 - **Wikipedia:** artist names, for "About the artist".
 - **Last.fm and ListenBrainz:** the songs you play, to your own account there.
+- **Google Play:** if you buy Supporter, Google handles the payment. The app learns only whether it was bought, never your card.
 - **Google Drive:** backup files and, if you switch on progress sync, your places in podcasts and audiobooks, to your own Drive. The app can only see the files it made itself.
 - **AI services (Gemini, OpenAI, Groq, DeepSeek, Mistral, OpenRouter or a server you type in):** for AI playlists, your wish and a list of song titles, artists and genres. For "Fill the empty fields with AI", the file name, folder name, length and known tags of that one song. It goes only to the service you chose, with your own key, when you press the button.
 - **radio-browser.info and radio stations:** your station search, and the connection to the station you play.
