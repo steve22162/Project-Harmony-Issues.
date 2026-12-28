@@ -11,7 +11,6 @@ Project Harmony is a music player made by Harmony License. This page says what t
 - What you play and how often, for the statistics and mixes. You can switch this off with "Do not record what I play".
 - Your last searches in the app. You can clear them on the search page.
 - Passwords, keys and sign-ins that you type for your own servers and accounts.
-- Your singing, if you record yourself. The recording and the finished song stay on the phone until you share them.
 - Your steps in Running. The app reads the movement sensor only while Running is on, and keeps no record of it.
 - Crash and performance reports. They leave the phone only if you share them yourself.
 
@@ -24,6 +23,7 @@ Each part below works only after you switch it on, sign in, or press its button.
 - **Telegram:** if you sign in, the app talks to Telegram to show and play songs from the channels you choose. Telegram receives what any Telegram app sends, such as your phone number at sign-in.
 - **Your own servers (Navidrome, Jellyfin, WebDAV, SMB):** your sign-in and what you play or like go to the server you typed in. Addresses that begin with http are not encrypted; the app warns you.
 - **GitHub:** when you download a language or the Japanese dictionary, the app fetches that file from our public page. Nothing about you is sent.
+- **Online ratings (on by default, under Settings, Library):** the title and artist of the song that plays go to MusicBrainz. Switch it off and nothing is sent.
 - **LRCLIB:** song title, artist, album and length, to find lyrics. If you press "Share with LRCLIB", also the lyrics you timed; they become public there.
 - **AcoustID:** a short print of the sound of a song and its length, when you press "Recognize", with your own key. The song itself is not sent. The cover then comes from the Cover Art Archive.
 - **Deezer:** artist names, to find pictures and similar artists. If you switch on "Tell me about new music", also the names of the artists you play most, once a day.
@@ -34,7 +34,7 @@ Each part below works only after you switch it on, sign in, or press its button.
 - **Last.fm and ListenBrainz:** the songs you play, to your own account there.
 - **Google Play:** if you buy Supporter, Google handles the payment. The app learns only whether it was bought, never your card.
 - **Google Drive:** backup files and, if you switch on progress sync, your places in podcasts and audiobooks, to your own Drive. The app can only see the files it made itself.
-- **AI services (Gemini, OpenAI, Groq, DeepSeek, Mistral, OpenRouter or a server you type in):** for AI playlists, your wish and a list of song titles, artists and genres. For "Fill the empty fields with AI", the file name, folder name, length and known tags of that one song. It goes only to the service you chose, with your own key, when you press the button.
+- **AI services (Gemini, OpenAI, Groq, DeepSeek, Mistral, OpenRouter or a server you type in):** for AI playlists, your wish and a list of song titles, artists and genres. For "Fill the empty fields with AI", the file name, folder name, length and known tags of that one song. For an episode summary (on by default for Supporter), that episode's title, show notes and transcript. It goes only to the service you chose, with your own key, when you press the button.
 - **radio-browser.info and radio stations:** your station search, and the connection to the station you play.
 - **Google Cast and DLNA:** the song, to the TV or speaker you choose on your own network.
 - **Party mode and remote control:** while you have them on, a web page on your own Wi-Fi shows what plays and what comes next, and lets people with the address search your songs and add them. It ends when you press Stop or the app closes.
@@ -51,7 +51,7 @@ Some Google parts are built in for casting, Drive sign-in, reading QR codes and 
 ## Permissions
 
 - **Music and audio:** to find and play your songs.
-- **Microphone:** only while you record yourself singing, or while the tuner runs. The tuner records nothing. The app asks at that moment.
+- **Microphone:** only while the tuner runs. The tuner records nothing. The app asks at that moment.
 - **Notifications:** for the player in the notification panel, downloads and reminders.
 - **Show over other apps:** only for floating lyrics.
 - **Alarms:** only for the music alarm.
