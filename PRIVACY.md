@@ -23,6 +23,7 @@ Each part below works only after you switch it on, sign in, or press its button.
 
 - **Telegram:** if you sign in, the app talks to Telegram to show and play songs from the channels you choose. Telegram receives what any Telegram app sends, such as your phone number at sign-in.
 - **Your own servers (Navidrome, Jellyfin, WebDAV, SMB):** your sign-in and what you play or like go to the server you typed in. Addresses that begin with http are not encrypted; the app warns you.
+- **GitHub:** when you download a language or the Japanese dictionary, the app fetches that file from our public page. Nothing about you is sent.
 - **LRCLIB:** song title, artist, album and length, to find lyrics. If you press "Share with LRCLIB", also the lyrics you timed; they become public there.
 - **AcoustID:** a short print of the sound of a song and its length, when you press "Recognize", with your own key. The song itself is not sent. The cover then comes from the Cover Art Archive.
 - **Deezer:** artist names, to find pictures and similar artists. If you switch on "Tell me about new music", also the names of the artists you play most, once a day.
